@@ -289,7 +289,7 @@ services:
     profiles: ["media", "all-plex", "all-jellyfin", "all", "all-video"]
 
   maintainerr:
-    image: ghcr.io/jorenn92/maintainerr:latest
+    image: ghcr.io/maintainerr/maintainerr:latest
     deploy:
       resources:
         limits:
